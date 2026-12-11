@@ -4,8 +4,25 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Life Tracker</title>
+    <link rel="stylesheet" href="style.css">
   </head>
   <body>
+      <header class="topbar">
     <h1>Life Tracker</h1>
+  </header>
+
+  <main class="content">
+    <section id="finance" class="screen">Finance screen</section>
+    <section id="health" class="screen">Health screen</section>
+    <section id="habits" class="screen">Habits screen</section>
+    <section id="notes" class="screen">Notes screen</section>
+  </main>
+
+  <nav class="nav">
+    <button class="nav-btn" data-screen="finance">Finance</button>
+    <button class="nav-btn" data-screen="health">Health</button>
+    <button class="nav-btn" data-screen="habits">Habits</button>
+    <button class="nav-btn" data-screen="notes">Notes</button>
+  </nav>
   </body>
 </html>
